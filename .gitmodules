@@ -1,0 +1,6 @@
+[submodule "youtube-downloader"]
+	path = youtube-downloader
+	url = https://github.com/MohammedMoataz/youtube-downloader.git
+[submodule "grabtube-extraction-service"]
+	path = grabtube-extraction-service
+	url = https://github.com/MohammedMoataz/grabtube-extraction-service.git
