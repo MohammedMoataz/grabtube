@@ -4,3 +4,6 @@
 [submodule "grabtube-extraction-service"]
 	path = grabtube-extraction-service
 	url = https://github.com/MohammedMoataz/grabtube-extraction-service.git
+[submodule "grabtube-extension"]
+	path = grabtube-extension
+	url = https://github.com/MohammedMoataz/grabtube-extension.git
